@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="description" content="NEXUS DIGITAL builds websites, business applications, social media strategies and creative digital experiences." />
+    <meta property="og:title" content="NEXUS DIGITAL — Digital Growth" />
+    <meta property="og:description" content="Your vision. Our technology. Unlimited digital possibilities." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>NEXUS DIGITAL | Digital Growth</title>
+  </head>
+  <body>
+    <!-- Netlify detects these forms at build time; React submits to them at runtime. -->
+    <form name="contact-enquiry" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact-enquiry" />
+      <input name="bot-field" />
+      <input name="name" /><input name="email" /><input name="phone" />
+      <input name="service" /><input name="budget" /><textarea name="message"></textarea>
+    </form>
+    <form name="quote-request" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="quote-request" />
+      <input name="bot-field" />
+      <input name="name" /><input name="email" /><input name="phone" />
+      <input name="service" /><input name="budget" /><input name="complexity" /><textarea name="message"></textarea>
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
